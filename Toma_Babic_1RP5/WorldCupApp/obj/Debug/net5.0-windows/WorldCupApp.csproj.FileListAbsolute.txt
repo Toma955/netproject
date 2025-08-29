@@ -1,0 +1,58 @@
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.exe
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.deps.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.runtimeconfig.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.runtimeconfig.dev.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\MainWindow.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\StartupWindow.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\TeamDetailsWindow.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\App.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp_MarkupCompile.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\MainWindow.baml
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\StartupWindow.baml
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\TeamDetailsWindow.baml
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.g.resources
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\refint\WorldCupApp.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\ref\WorldCupApp.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupData.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupData.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.csproj.CopyComplete
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.exe
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupData.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupData.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.csproj.AssemblyReference.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\MainWindow.baml
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\StartupWindow.baml
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\TeamDetailsWindow.baml
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\MainWindow.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\StartupWindow.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\Views\TeamDetailsWindow.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\App.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp_MarkupCompile.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.g.resources
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.AssemblyInfoInputs.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.AssemblyInfo.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.csproj.CoreCompileInputs.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\refint\WorldCupApp.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.deps.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.runtimeconfig.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.runtimeconfig.dev.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\bin\Debug\net5.0-windows\WorldCupApp.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.csproj.CopyComplete
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\WorldCupApp.genruntimeconfig.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupApp\obj\Debug\net5.0-windows\ref\WorldCupApp.dll

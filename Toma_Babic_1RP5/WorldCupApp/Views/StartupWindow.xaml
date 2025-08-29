@@ -1,0 +1,35 @@
+﻿<Window x:Class="WorldCupApp.Views.StartupWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Postavke aplikacije" Height="300" Width="500" WindowStartupLocation="CenterScreen"
+        Background="#2E7D32" Foreground="White" FontFamily="Segoe UI" FontSize="14">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Width="350">
+            <TextBlock Text="Postavke Aplikacije" FontSize="20" FontWeight="Bold" TextAlignment="Center" Margin="0,0,0,10"/>
+
+            <TextBlock Text="Odaberi prvenstvo:"/>
+            <ComboBox x:Name="cmbPrvenstvo" Width="200" Margin="0,5,0,10">
+                <ComboBoxItem Content="Muško" Tag="men"/>
+                <ComboBoxItem Content="Žensko" Tag="women"/>
+            </ComboBox>
+
+            <TextBlock Text="Odaberi jezik:"/>
+            <ComboBox x:Name="cmbJezik" Width="200" Margin="0,5,0,10">
+                <ComboBoxItem Content="Hrvatski" Tag="hr"/>
+                <ComboBoxItem Content="Engleski" Tag="en"/>
+            </ComboBox>
+
+            <TextBlock Text="Odaberi veličinu prozora:"/>
+            <ComboBox x:Name="cmbRezolucija" Width="200" Margin="0,5,0,10">
+                <ComboBoxItem Content="1024x768" Tag="1024x768"/>
+                <ComboBoxItem Content="1280x720" Tag="1280x720"/>
+                <ComboBoxItem Content="1920x1080" Tag="1920x1080"/>
+                <ComboBoxItem Content="Fullscreen" Tag="fullscreen"/>
+            </ComboBox>
+
+            <Button Content="Spremi postavke" Click="BtnSpremi_Click" Width="150" Height="40"
+                    Background="White" Foreground="#2E7D32" FontWeight="Bold" Margin="10"/>
+        </StackPanel>
+    </Grid>
+</Window>

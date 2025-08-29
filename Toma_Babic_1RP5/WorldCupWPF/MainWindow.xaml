@@ -1,0 +1,261 @@
+﻿<Window x:Class="WorldCupWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WorldCupWPF"
+        mc:Ignorable="d"
+        Title="World Cup Application" Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen">
+    
+    <Window.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Background" Value="#2196F3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" 
+                                CornerRadius="3" 
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                            VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#1976D2"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        
+        <Style TargetType="ComboBox">
+            <Setter Property="Padding" Value="5"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="MinWidth" Value="120"/>
+        </Style>
+        
+        <!-- Toggle Switch Style - Football Theme -->
+        <Style x:Key="ToggleSwitchStyle" TargetType="ToggleButton">
+            <Setter Property="Width" Value="120"/>
+            <Setter Property="Height" Value="32"/>
+            <Setter Property="Background" Value="#2E7D32"/>
+            <Setter Property="BorderBrush" Value="#1B5E20"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border x:Name="Border" 
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="16">
+                            <Grid>
+                                <TextBlock x:Name="TextBlock" 
+                                           Text="Men" 
+                                           HorizontalAlignment="Center" 
+                                           VerticalAlignment="Center"
+                                           FontWeight="Bold"
+                                           Foreground="White"/>
+                                <Ellipse x:Name="Slider" 
+                                         Width="24" 
+                                         Height="24" 
+                                         Fill="White" 
+                                         HorizontalAlignment="Left" 
+                                         Margin="4,0,0,0"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Border" Property="Background" Value="#388E3C"/>
+                                <Setter TargetName="TextBlock" Property="Text" Value="Women"/>
+                                <Setter TargetName="Slider" Property="HorizontalAlignment" Value="Right"/>
+                                <Setter TargetName="Slider" Property="Margin" Value="0,0,4,0"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Border" Property="Background" Value="#1B5E20"/>
+                            </Trigger>
+                            <MultiTrigger>
+                                <MultiTrigger.Conditions>
+                                    <Condition Property="IsMouseOver" Value="True"/>
+                                    <Condition Property="IsChecked" Value="True"/>
+                                </MultiTrigger.Conditions>
+                                <Setter TargetName="Border" Property="Background" Value="#2E7D32"/>
+                            </MultiTrigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#1976D2" Padding="20,15">
+            <TextBlock Text="World Cup 2022 Application" 
+                       FontSize="24" 
+                       FontWeight="Bold" 
+                       Foreground="White" 
+                       HorizontalAlignment="Center"/>
+        </Border>
+        
+        <!-- Controls -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" 
+                    HorizontalAlignment="Center" 
+                    Margin="20,10">
+            <TextBlock Text="Gender:" 
+                       VerticalAlignment="Center" 
+                       Margin="0,0,10,0" 
+                       FontWeight="Bold"/>
+            <ToggleButton x:Name="GenderToggleButton" 
+                          Style="{StaticResource ToggleSwitchStyle}"
+                          Checked="GenderToggleButton_Checked"
+                          Unchecked="GenderToggleButton_Unchecked"/>
+            
+            <Button x:Name="LoadTeamsButton" 
+                    Content="Load Teams" 
+                    Click="LoadTeamsButton_Click" 
+                    Margin="20,0,0,0"/>
+            
+            <Button x:Name="LoadMatchesButton" 
+                    Content="Load Matches" 
+                    Click="LoadMatchesButton_Click"/>
+            
+            <Button x:Name="RefreshButton" 
+                    Content="Refresh" 
+                    Click="RefreshButton_Click"/>
+        </StackPanel>
+        
+        <!-- Main Content -->
+        <TabControl Grid.Row="2" Margin="20">
+            <TabItem Header="Teams">
+                <DataGrid x:Name="TeamsDataGrid" 
+                          AutoGenerateColumns="False" 
+                          IsReadOnly="True"
+                          GridLinesVisibility="Horizontal"
+                          AlternatingRowBackground="#F5F5F5">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Country" Binding="{Binding Country}" Width="150"/>
+                        <DataGridTextColumn Header="FIFA Code" Binding="{Binding FIFA_Code}" Width="100"/>
+                        <DataGridTextColumn Header="Wins" Binding="{Binding Wins}" Width="80"/>
+                        <DataGridTextColumn Header="Losses" Binding="{Binding Losses}" Width="80"/>
+                        <DataGridTextColumn Header="Draws" Binding="{Binding Draws}" Width="80"/>
+                        <DataGridTextColumn Header="Points" Binding="{Binding Points}" Width="80"/>
+                        <DataGridTextColumn Header="Goals For" Binding="{Binding Goals_For}" Width="100"/>
+                        <DataGridTextColumn Header="Goals Against" Binding="{Binding Goals_Against}" Width="120"/>
+                        <DataGridTextColumn Header="Goal Difference" Binding="{Binding GoalDifference}" Width="120"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            
+            <TabItem Header="Matches">
+                <DataGrid x:Name="MatchesDataGrid" 
+                          AutoGenerateColumns="False" 
+                          IsReadOnly="True"
+                          GridLinesVisibility="Horizontal"
+                          AlternatingRowBackground="#F5F5F5">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Home Team" Binding="{Binding Home_Team.Country}" Width="120"/>
+                        <DataGridTextColumn Header="Away Team" Binding="{Binding Away_Team.Country}" Width="120"/>
+                        <DataGridTextColumn Header="Stage" Binding="{Binding Stage_Name}" Width="100"/>
+                        <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="80"/>
+                        <DataGridTextColumn Header="Date" Binding="{Binding Date}" Width="100"/>
+                        <DataGridTextColumn Header="Location" Binding="{Binding Location}" Width="120"/>
+                        <DataGridTextColumn Header="Winner" Binding="{Binding Winner}" Width="100"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </TabItem>
+            
+            <TabItem Header="Team Details">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    
+                    <StackPanel Grid.Column="0" Margin="10">
+                        <TextBlock Text="Select Team:" FontWeight="Bold" Margin="0,0,0,10"/>
+                        <ComboBox x:Name="TeamSelectionComboBox" 
+                                  SelectionChanged="TeamSelectionComboBox_SelectionChanged"/>
+                        <Button x:Name="LoadTeamDetailsButton" 
+                                Content="Load Team Details" 
+                                Click="LoadTeamDetailsButton_Click" 
+                                Margin="0,10,0,0"/>
+                    </StackPanel>
+                    
+                    <ScrollViewer Grid.Column="1" Margin="10">
+                        <StackPanel x:Name="TeamDetailsPanel">
+                            <TextBlock Text="Team Details" FontWeight="Bold" FontSize="16" Margin="0,0,0,10"/>
+                            <TextBlock x:Name="TeamInfoTextBlock" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </TabItem>
+            
+            <TabItem Header="Group Results">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+                    
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="10">
+                        <TextBlock Text="Group:" VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="Bold"/>
+                        <ComboBox x:Name="GroupSelectionComboBox" Width="100" Margin="0,0,20,0"/>
+                        <Button x:Name="LoadGroupResultsButton" 
+                                Content="Load Group Results" 
+                                Click="LoadGroupResultsButton_Click"/>
+                        <Button x:Name="LoadAllGroupsButton" 
+                                Content="Load All Groups" 
+                                Click="LoadAllGroupsButton_Click" 
+                                Margin="10,0,0,0"/>
+                    </StackPanel>
+                    
+                    <DataGrid Grid.Row="1" x:Name="GroupResultsDataGrid" 
+                              AutoGenerateColumns="False" 
+                              IsReadOnly="True"
+                              GridLinesVisibility="Horizontal"
+                              AlternatingRowBackground="#F5F5F5"
+                              Margin="10">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Group" Binding="{Binding Group}" Width="60"/>
+                            <DataGridTextColumn Header="Position" Binding="{Binding GroupPosition}" Width="80"/>
+                            <DataGridTextColumn Header="Country" Binding="{Binding Country}" Width="150"/>
+                            <DataGridTextColumn Header="FIFA Code" Binding="{Binding FIFA_Code}" Width="100"/>
+                            <DataGridTextColumn Header="Wins" Binding="{Binding Wins}" Width="80"/>
+                            <DataGridTextColumn Header="Losses" Binding="{Binding Losses}" Width="80"/>
+                            <DataGridTextColumn Header="Draws" Binding="{Binding Draws}" Width="80"/>
+                            <DataGridTextColumn Header="Points" Binding="{Binding Points}" Width="80"/>
+                            <DataGridTextColumn Header="Goals For" Binding="{Binding Goals_For}" Width="100"/>
+                            <DataGridTextColumn Header="Goals Against" Binding="{Binding Goals_Against}" Width="120"/>
+                            <DataGridTextColumn Header="Goal Difference" Binding="{Binding GoalDifference}" Width="120"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+        </TabControl>
+        
+        <!-- Status Bar -->
+        <StatusBar Grid.Row="3">
+            <StatusBarItem>
+                <TextBlock x:Name="StatusTextBlock" Text="Ready"/>
+            </StatusBarItem>
+            <Separator/>
+            <StatusBarItem>
+                <ProgressBar x:Name="ProgressBar" Width="100" Height="16" Visibility="Collapsed"/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>

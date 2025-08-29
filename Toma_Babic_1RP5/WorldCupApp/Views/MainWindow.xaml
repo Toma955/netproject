@@ -1,0 +1,246 @@
+﻿<Window x:Class="WorldCupApp.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="World Cup App" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header s naslovom -->
+        <Border Grid.Row="0" Background="#1E3A8A" Padding="20">
+            <TextBlock Text="⚽ World Cup App ⚽" 
+                       FontSize="28" FontWeight="Bold" 
+                       Foreground="White" 
+                       HorizontalAlignment="Center"/>
+        </Border>
+        
+        <!-- Glavni sadržaj -->
+        <StackPanel Grid.Row="1" Margin="30">
+            
+            <!-- Pretraživanje reprezentacija -->
+            <Border Background="#F8FAFC" Padding="20" CornerRadius="8" BorderBrush="#E2E8F0" BorderThickness="1" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="🔍 Pretraži reprezentaciju" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                    <TextBox x:Name="txtPretrazivanje" 
+                             Height="35" 
+                             FontSize="14"
+                             VerticalContentAlignment="Center"
+                             TextChanged="txtPretrazivanje_TextChanged">
+                        <TextBox.Style>
+                            <Style TargetType="TextBox">
+                                <Style.Triggers>
+                                    <Trigger Property="Text" Value="">
+                                        <Setter Property="Background">
+                                            <Setter.Value>
+                                                <VisualBrush Stretch="None" AlignmentX="Left" AlignmentY="Center">
+                                                    <VisualBrush.Visual>
+                                                        <TextBlock Text="Upišite naziv države ili FIFA kod..." 
+                                                                   Foreground="Gray" 
+                                                                   FontStyle="Italic" 
+                                                                   Margin="5,0,0,0"/>
+                                                    </VisualBrush.Visual>
+                                                </VisualBrush>
+                                            </Setter.Value>
+                                        </Setter>
+                                    </Trigger>
+                                </Style.Triggers>
+                            </Style>
+                        </TextBox.Style>
+                    </TextBox>
+                </StackPanel>
+            </Border>
+            
+            <!-- Odabir reprezentacije i FIFA kod u istom redu -->
+            <Grid Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Padajući izbornik s reprezentacijama -->
+                <Border Grid.Column="0" Background="#F0FDF4" Padding="20" CornerRadius="8" BorderBrush="#86EFAC" BorderThickness="1" Margin="0,0,10,0">
+                    <StackPanel>
+                        <TextBlock Text="🌍 Odaberi reprezentaciju" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                        <ComboBox x:Name="cmbReprezentacije2" 
+                                  Height="35" 
+                                  FontSize="14"
+                                  SelectionChanged="cmbReprezentacije2_SelectionChanged"
+                                  IsEditable="False"/>
+                        
+                        <!-- Dodaje se CheckBox i Button -->
+                        <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                            <CheckBox x:Name="chkIgraciReprezentacije" 
+                                      Content="Prikaži igrače" 
+                                      Margin="0,0,10,0"
+                                      Checked="chkIgraciReprezentacije_Checked"
+                                      Unchecked="chkIgraciReprezentacije_Unchecked"/>
+                            <Button x:Name="BtnDetalji" 
+                                    Content="Detalji tima" 
+                                    Click="BtnDetalji_Click"
+                                    Padding="10,5"
+                                    Background="#059669" 
+                                    Foreground="White"
+                                    BorderThickness="0"/>
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+
+                <!-- FIFA kod (3 kućice) -->
+                <Border Grid.Column="1" Background="#FEFCE8" Padding="20" CornerRadius="8" BorderBrush="#FDE047" BorderThickness="1" Margin="10,0,0,0">
+                    <StackPanel>
+                        <TextBlock Text="🏷️ FIFA kod" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                        <TextBox x:Name="txtFifaKod" 
+                                 Height="35" 
+                                 FontSize="14"
+                                 MaxLength="3"
+                                 TextChanged="txtFifaKod_TextChanged"
+                                 HorizontalContentAlignment="Center"
+                                 FontFamily="Consolas"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- Kvadrat s rezultatima nogometnih utakmica -->
+            <Border Background="#F3E8FF" Padding="20" CornerRadius="8" BorderBrush="#C084FC" BorderThickness="2" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="⚽ Rezultati nogometnih utakmica" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10"/>
+                    <TextBlock x:Name="txtMacevi" 
+                               Text="Odaberite reprezentaciju ili unesite FIFA kod..." 
+                               FontSize="14" 
+                               FontWeight="Medium"
+                               TextWrapping="Wrap"/>
+                </StackPanel>
+            </Border>
+
+            <!-- 4 kvadrata jedan pored drugog -->
+            <Grid Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Kvadrat 1 - Popis svih igrača (drag source) -->
+                <Border Grid.Column="0" Background="#059669" Padding="15" CornerRadius="8" BorderBrush="White" BorderThickness="2" Margin="0,0,5,0">
+                    <StackPanel>
+                        <TextBlock Text="👥 Svi igrači" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="White"/>
+                        <ListBox x:Name="lstSviIgraci" 
+                                 Height="150" 
+                                 Background="Transparent" 
+                                 BorderThickness="0"
+                                 Foreground="White"
+                                 AllowDrop="False">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" Margin="2">
+                                        <TextBlock Text="{Binding Shirt_Number}" 
+                                                   FontWeight="Bold" 
+                                                   Margin="0,0,5,0" 
+                                                   Foreground="Yellow"/>
+                                        <TextBlock Text="{Binding Name}" 
+                                                   TextWrapping="Wrap"/>
+                                        <TextBlock Text=" (" Foreground="LightGray"/>
+                                        <TextBlock Text="{Binding Position}" 
+                                                   Foreground="LightBlue"/>
+                                        <TextBlock Text=")" Foreground="LightGray"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </StackPanel>
+                </Border>
+
+                <!-- Kvadrat 2 - Odabrani igrači (drop target) -->
+                <Border Grid.Column="1" Background="#059669" Padding="15" CornerRadius="8" BorderBrush="White" BorderThickness="2" Margin="2,0,2,0">
+                    <StackPanel>
+                        <TextBlock Text="🎯 Odabrani igrači" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="White"/>
+                        <ListBox x:Name="lstOdabraniIgraci" 
+                                 Height="150" 
+                                 Background="Transparent" 
+                                 BorderThickness="0"
+                                 Foreground="White"
+                                 AllowDrop="True"
+                                 Drop="lstOdabraniIgraci_Drop"
+                                 DragOver="lstOdabraniIgraci_DragOver">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" Margin="2">
+                                        <TextBlock Text="{Binding Shirt_Number}" 
+                                                   FontWeight="Bold" 
+                                                   Margin="0,0,5,0" 
+                                                   Foreground="Yellow"/>
+                                        <TextBlock Text="{Binding Name}" 
+                                                   TextWrapping="Wrap"/>
+                                        <TextBlock Text=" (" Foreground="LightGray"/>
+                                        <TextBlock Text="{Binding Position}" 
+                                                   Foreground="LightBlue"/>
+                                        <TextBlock Text=")" Foreground="LightGray"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </StackPanel>
+                </Border>
+
+                <!-- Kvadrat 3 -->
+                <Border Grid.Column="2" Background="#059669" Padding="15" CornerRadius="8" BorderBrush="White" BorderThickness="2" Margin="2,0,2,0">
+                    <StackPanel>
+                        <TextBlock Text="🏆 Kvadrat 3" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBlock x:Name="txtKvadrat3" Text="Podaci..." FontSize="12" TextWrapping="Wrap" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Kvadrat 4 -->
+                <Border Grid.Column="3" Background="#059669" Padding="15" CornerRadius="8" BorderBrush="White" BorderThickness="2" Margin="5,0,0,0">
+                    <StackPanel>
+                        <TextBlock Text="⭐ Kvadrat 4" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="White"/>
+                        <TextBlock x:Name="txtKvadrat4" Text="Podaci..." FontSize="12" TextWrapping="Wrap" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+
+            <!-- Veliki kvadrat s utakmicama i sliderom -->
+            <Border Background="#059669" Padding="20" CornerRadius="8" BorderBrush="White" BorderThickness="2" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="⚽ Sve utakmice odabrane reprezentacije" FontSize="16" FontWeight="SemiBold" Margin="0,0,0,10" Foreground="White"/>
+                    
+                    <!-- Slider za broj prikazanih utakmica -->
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <TextBlock Text="Broj utakmica:" FontSize="12" Foreground="White" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <Slider x:Name="sliderUtakmice" 
+                                Minimum="1" 
+                                Maximum="20" 
+                                Value="5" 
+                                Width="200" 
+                                TickFrequency="1" 
+                                IsSnapToTickEnabled="True"/>
+                        <TextBlock x:Name="txtSliderValue" Text="5" FontSize="12" Foreground="White" VerticalAlignment="Center" Margin="10,0,0,0"/>
+                    </StackPanel>
+                    
+                    <!-- ScrollViewer za utakmice -->
+                    <ScrollViewer Height="200" VerticalScrollBarVisibility="Auto">
+                        <TextBlock x:Name="txtSveUtakmice" 
+                                   Text="Odaberite reprezentaciju da vidite sve utakmice..." 
+                                   FontSize="14" 
+                                   FontWeight="Medium"
+                                   TextWrapping="Wrap"
+                                   Foreground="White"/>
+                    </ScrollViewer>
+                </StackPanel>
+            </Border>
+
+            <!-- Prikaz rezultata -->
+            <Border Background="#F0F9FF" Padding="20" CornerRadius="8" BorderBrush="#0EA5E9" BorderThickness="2" Margin="0,0,0,15">
+                <TextBlock x:Name="txtRezultat" 
+                           Text="Rezultat: -" 
+                           FontSize="16" 
+                           FontWeight="Medium"
+                           TextWrapping="Wrap"/>
+            </Border>
+        </StackPanel>
+    </Grid>
+</Window>

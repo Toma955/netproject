@@ -1,0 +1,46 @@
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.exe
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.deps.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.runtimeconfig.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.runtimeconfig.dev.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupData.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupData.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.MainForm.resources
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.WorldCupFinalsForm.resources
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.CopyComplete
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\refint\WorldCupWinForms.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\ref\WorldCupWinForms.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.AssemblyReference.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.MainForm.resources
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.WorldCupFinalsForm.resources
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.GenerateResource.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.GeneratedMSBuildEditorConfig.editorconfig
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.AssemblyInfoInputs.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.AssemblyInfo.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.CoreCompileInputs.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\refint\WorldCupWinForms.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.exe
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.deps.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.runtimeconfig.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.runtimeconfig.dev.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupWinForms.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupData.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\bin\Debug\net5.0-windows\WorldCupData.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.csproj.CopyComplete
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\WorldCupWinForms.genruntimeconfig.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWinForms\obj\Debug\net5.0-windows\ref\WorldCupWinForms.dll

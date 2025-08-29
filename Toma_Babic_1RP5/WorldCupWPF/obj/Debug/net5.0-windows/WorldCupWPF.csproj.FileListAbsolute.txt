@@ -1,0 +1,93 @@
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\football_field_texture.jpg
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.exe
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.deps.json
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.runtimeconfig.json
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.runtimeconfig.dev.json
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.dll
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\ref\WorldCupWPF.dll
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.pdb
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupData.dll
+D:\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupData.pdb
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.AssemblyReference.cache
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\FootballTheme.baml
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\SettingsWindow.baml
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\MainWindow.g.cs
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\SettingsWindow.g.cs
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\App.g.cs
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_Content.g.cs
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_MarkupCompile.cache
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_MarkupCompile.lref
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\MainWindow.baml
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.g.resources
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.AssemblyInfoInputs.cache
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.AssemblyInfo.cs
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.CoreCompileInputs.cache
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.CopyComplete
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.dll
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\ref\WorldCupWPF.dll
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.pdb
+D:\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\football_field_texture.jpg
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.exe
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.deps.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.runtimeconfig.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.runtimeconfig.dev.json
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupData.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupData.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\FootballTheme.baml
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\SettingsWindow.baml
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\MainWindow.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\SettingsWindow.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\App.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_Content.g.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_MarkupCompile.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_MarkupCompile.lref
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\MainWindow.baml
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.g.resources
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.CopyComplete
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\refint\WorldCupWPF.dll
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.pdb
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\ref\WorldCupWPF.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\football_field_texture.jpg
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.exe
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.deps.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.runtimeconfig.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.runtimeconfig.dev.json
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupWPF.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\Newtonsoft.Json.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupData.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\bin\Debug\net5.0-windows\WorldCupData.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.AssemblyReference.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\FootballTheme.baml
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\SettingsWindow.baml
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\MainWindow.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\SettingsWindow.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\App.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_Content.g.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_MarkupCompile.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF_MarkupCompile.lref
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\MainWindow.baml
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.g.resources
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.GeneratedMSBuildEditorConfig.editorconfig
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.AssemblyInfoInputs.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.AssemblyInfo.cs
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.CoreCompileInputs.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.csproj.CopyComplete
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\refint\WorldCupWPF.dll
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.pdb
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\WorldCupWPF.genruntimeconfig.cache
+D:\Toma_Babic_2IP2 (1)\Toma_Babic_1RP5\WorldCupWPF\obj\Debug\net5.0-windows\ref\WorldCupWPF.dll
